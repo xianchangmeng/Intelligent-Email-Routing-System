@@ -1,0 +1,35 @@
+{"subject": "Refund for double charge", "body": "Hey, I got charged twice for last month. Please refund the extra.", "from": "user1@example.com"}
+{"subject": "Job application for backend engineer", "body": "Dear HR, please see my CV attached for the backend engineer position.", "from": "candidate@example.com"}
+{"subject": "App crashes when I open settings", "body": "Hi, the mobile app crashes whenever I open the settings page.", "from": "user2@example.com"}
+{"subject": "Invoice for February", "body": "Attached is your invoice for February 2025.", "from": "billing@vendor.com"}
+{"subject": "Question about your pricing plans", "body": "Hello, I want to understand the differences between your Pro and Enterprise plans.", "from": "prospect@example.com"}
+{"subject": "Unable to reset my password", "body": "Hello, I tried resetting my password but the reset link keeps saying expired.", "from": "alex.brown@example.com"}
+{"subject": "Follow-up on refund request", "body": "Hi, I messaged earlier about a refund for the incorrect billing charge. Any update?", "from": "customer.help@example.com"}
+{"subject": "Applying for data analyst role", "body": "Dear HR team, I would like to submit my application for the Data Analyst position. Resume attached.", "from": "jobseeker123@example.com"}
+{"subject": "Mobile app freezes on login screen", "body": "The app freezes completely when I try to log in using Google Sign-In.", "from": "mike.lee@example.com"}
+{"subject": "Payment not going through", "body": "Hi, I'm trying to pay for my subscription but the transaction keeps failing.", "from": "user93@example.com"}
+{"subject": "Need invoice for tax purposes", "body": "Hello, could you send me the invoice for March? I need it for tax filing.", "from": "sarah.chen@example.com"}
+{"subject": "Interested in enterprise pricing", "body": "Could you share details on enterprise-tier pricing and volume discounts?", "from": "ceo@techstart.io"}
+{"subject": "Crash when uploading photo", "body": "Whenever I upload a profile picture, the app crashes with an error.", "from": "userupload@example.com"}
+{"subject": "Resume for marketing specialist position", "body": "Hello HR, please consider my resume for the Marketing Specialist role.", "from": "anna.writer@example.com"}
+{"subject": "Double payment processed", "body": "I was charged twice when upgrading my plan. Please reverse one charge.", "from": "john.payments@example.com"}
+{"subject": "Subscription cancelation request", "body": "Hi, I would like to cancel my monthly subscription effective immediately.", "from": "jane.cancel@example.com"}
+{"subject": "Discount for annual plan?", "body": "Do you have a discount if I pay for a full year upfront?", "from": "buyer2025@example.com"}
+{"subject": "System outage?", "body": "Hello, I can't access the dashboard. Is your system currently down?", "from": "it@corpco.org"}
+{"subject": "Submit CV for UI designer role", "body": "Dear hiring team, I am applying for the UI designer role. Please find CV.", "from": "designme@example.com"}
+{"subject": "Billing error on latest invoice", "body": "The invoice for March shows the wrong total amount. Please review.", "from": "lily.billing@example.com"}
+{"subject": "App keeps logging me out", "body": "Every time I close the app, I am logged out automatically. Can you help?", "from": "logout.issue@example.com"}
+{"subject": "Question about API limits", "body": "Hi, what are the rate limits for the free API tier?", "from": "devteam@example.com"}
+{"subject": "Job inquiry: Operations Assistant", "body": "Hello, I would like to apply for the Operations Assistant vacancy.", "from": "ops.candidate@example.com"}
+{"subject": "Refund still not received", "body": "I was promised a refund last week but haven't received it yet.", "from": "refundme@example.com"}
+{"subject": "Trouble exporting reports", "body": "I cannot export the analytics report to PDF. It shows an unknown error.", "from": "reporting@example.com"}
+{"subject": "Request for annual invoice", "body": "Hi, could you send me the annual invoice for our subscription renewal?", "from": "finance@example.org"}
+{"subject": "App extremely slow after update", "body": "Since the last update, the app takes 20 seconds to load each screen.", "from": "userperf@example.com"}
+{"subject": "Inquiry about partner program", "body": "I want to learn more about your partner program and requirements.", "from": "founder@startuphub.io"}
+{"subject": "Incorrect tax calculation", "body": "Hello, my invoice shows the wrong tax percentage. Please fix.", "from": "accounting@example.com"}
+{"subject": "Voice call feature not available", "body": "I cannot find the voice call option in the app as shown in the tutorial.", "from": "callfeature@example.com"}
+{"subject": "Applying for internship program", "body": "Dear HR, I am interested in your summer internship. CV attached.", "from": "student.apply@example.edu"}
+{"subject": "Need quote for 50 licenses", "body": "Hello, could you send an official quote for 50 team licenses?", "from": "procurement@example.net"}
+{"subject": "Cannot update billing address", "body": "I tried updating my billing address but the Save button does nothing.", "from": "billingfix@example.com"}
+{"subject": "Feature request: Dark mode", "body": "It would be great if your app had a dark mode option.", "from": "feedbacklover@example.com"}
+{"subject": "Unable to verify my email", "body": "The email verification link leads to a 404 error.", "from": "verify.problem@example.com"}

@@ -1,0 +1,771 @@
+{
+  "fallback_route": "Inbox",
+  "intents": [
+    {
+      "name": "request refund",
+      "route_to": "Support",
+      "patterns": {
+        "must_include_any": [
+          [
+            "refund",
+            "charge"
+          ],
+          [
+            "double",
+            "billing"
+          ]
+        ],
+        "subject_keywords": [
+          "invoice"
+        ],
+        "sender_domain_boost": [
+          "paypal.com"
+        ],
+        "negative": [
+          "free trial"
+        ]
+      }
+    },
+    {
+      "name": "job application",
+      "route_to": "HR",
+      "patterns": {
+        "must_include_any": [
+          [
+            "application",
+            "cv"
+          ],
+          [
+            "interview",
+            "schedule"
+          ]
+        ],
+        "subject_keywords": [
+          "job",
+          "position"
+        ],
+        "negative": [
+          "unsubscribe"
+        ]
+      }
+    },
+    {
+      "name": "app issue",
+      "route_to": "Support",
+      "patterns": {
+        "must_include_any": [
+          [
+            "crash",
+            "freeze"
+          ],
+          [
+            "login",
+            "sign in"
+          ]
+        ],
+        "subject_keywords": [
+          "app",
+          "mobile"
+        ],
+        "negative": [
+          "uninstall",
+          "game"
+        ]
+      }
+    },
+    {
+      "name": "billing",
+      "route_to": "Billing",
+      "patterns": {
+        "must_include_any": [
+          [
+            "invoice",
+            "payment"
+          ],
+          [
+            "subscription",
+            "renewal"
+          ]
+        ],
+        "subject_keywords": [
+          "amount",
+          "due"
+        ],
+        "sender_domain_boost": [
+          "billing@"
+        ]
+      }
+    },
+    {
+      "name": "rfi",
+      "route_to": "Sales",
+      "patterns": {
+        "must_include_any": [
+          [
+            "pricing",
+            "plans"
+          ],
+          [
+            "features",
+            "comparison"
+          ]
+        ],
+        "subject_keywords": [
+          "enterprise",
+          "proposal"
+        ],
+        "negative": [
+          "free trial"
+        ]
+      }
+    },
+    {
+      "name": "password reset issue",
+      "route_to": "Support",
+      "patterns": {
+        "must_include_any": [
+          [
+            "reset",
+            "password"
+          ],
+          [
+            "link expired"
+          ]
+        ],
+        "subject_keywords": [
+          "account"
+        ],
+        "negative": [
+          "unsubscribe"
+        ]
+      }
+    },
+    {
+      "name": "follow up on refund request",
+      "route_to": "Support",
+      "patterns": {
+        "must_include_any": [
+          [
+            "refund",
+            "status"
+          ],
+          [
+            "update",
+            "request"
+          ]
+        ],
+        "subject_keywords": [
+          "invoice"
+        ],
+        "negative": [
+          "unsubscribe"
+        ]
+      }
+    },
+    {
+      "name": "technical support app issue",
+      "route_to": "Support",
+      "patterns": {
+        "must_include_any": [
+          [
+            "app",
+            "crash"
+          ],
+          [
+            "freeze",
+            "login"
+          ]
+        ],
+        "subject_keywords": [
+          "mobile",
+          "technical"
+        ],
+        "negative": [
+          "uninstall"
+        ]
+      }
+    },
+    {
+      "name": "payment issue",
+      "route_to": "Support",
+      "patterns": {
+        "must_include_any": [
+          [
+            "payment",
+            "fail"
+          ],
+          [
+            "transaction",
+            "error"
+          ]
+        ],
+        "subject_keywords": [
+          "subscription"
+        ],
+        "negative": [
+          "unsubscribe"
+        ]
+      }
+    },
+    {
+      "name": "request invoice",
+      "route_to": "Billing",
+      "patterns": {
+        "must_include_any": [
+          [
+            "invoice",
+            "tax"
+          ],
+          [
+            "bill",
+            "statement"
+          ]
+        ],
+        "subject_keywords": [
+          "amount",
+          "due"
+        ],
+        "negative": [
+          "unsubscribe"
+        ]
+      }
+    },
+    {
+      "name": "request for enterprise pricing",
+      "route_to": "Sales",
+      "patterns": {
+        "must_include_any": [
+          [
+            "enterprise",
+            "pricing"
+          ],
+          [
+            "volume discount",
+            "plan"
+          ]
+        ],
+        "subject_keywords": [
+          "proposal",
+          "quote"
+        ],
+        "negative": [
+          "unsubscribe"
+        ]
+      }
+    },
+    {
+      "name": "technical issue",
+      "route_to": "Support",
+      "patterns": {
+        "must_include_any": [
+          [
+            "crash",
+            "freeze"
+          ],
+          [
+            "login",
+            "sign in"
+          ]
+        ],
+        "subject_keywords": [
+          "app",
+          "technical"
+        ],
+        "negative": [
+          "uninstall"
+        ]
+      }
+    },
+    {
+      "name": "application",
+      "route_to": "HR",
+      "patterns": {
+        "must_include_any": [
+          [
+            "resume",
+            "cv"
+          ],
+          [
+            "cover letter",
+            "application"
+          ]
+        ],
+        "subject_keywords": [
+          "job",
+          "opportunity"
+        ],
+        "negative": [
+          "unsubscribe"
+        ]
+      }
+    },
+    {
+      "name": "refund request",
+      "route_to": "Support",
+      "patterns": {
+        "must_include_any": [
+          [
+            "charge",
+            "billing"
+          ],
+          [
+            "double",
+            "error"
+          ]
+        ],
+        "subject_keywords": [
+          "invoice"
+        ],
+        "negative": [
+          "unsubscribe"
+        ]
+      }
+    },
+    {
+      "name": "subscription cancelation",
+      "route_to": "Billing",
+      "patterns": {
+        "must_include_any": [
+          [
+            "cancel",
+            "subscription"
+          ],
+          [
+            "terminate",
+            "account"
+          ]
+        ],
+        "subject_keywords": [
+          "bill",
+          "payment"
+        ],
+        "negative": [
+          "unsubscribe"
+        ]
+      }
+    },
+    {
+      "name": "request discount",
+      "route_to": "Sales",
+      "patterns": {
+        "must_include_any": [
+          [
+            "discount",
+            "offer"
+          ],
+          [
+            "promotion code",
+            "coupon"
+          ]
+        ],
+        "subject_keywords": [
+          "plan",
+          "price"
+        ],
+        "negative": [
+          "unsubscribe"
+        ]
+      }
+    },
+    {
+      "name": "system issue",
+      "route_to": "IT",
+      "patterns": {
+        "must_include_any": [
+          [
+            "outage",
+            "error"
+          ],
+          [
+            "downtime",
+            "issue"
+          ]
+        ],
+        "subject_keywords": [
+          "system",
+          "server"
+        ],
+        "negative": [
+          "unsubscribe"
+        ]
+      }
+    },
+    {
+      "name": "billing error",
+      "route_to": "Billing",
+      "patterns": {
+        "must_include_any": [
+          [
+            "error",
+            "billing"
+          ],
+          [
+            "invoice",
+            "amount"
+          ]
+        ],
+        "subject_keywords": [
+          "payment",
+          "charge"
+        ],
+        "negative": [
+          "unsubscribe"
+        ]
+      }
+    },
+    {
+      "name": "technical support",
+      "route_to": "Support",
+      "patterns": {
+        "must_include_any": [
+          [
+            "help",
+            "assistance"
+          ],
+          [
+            "issue",
+            "problem"
+          ]
+        ],
+        "subject_keywords": [
+          "app",
+          "technical"
+        ],
+        "negative": [
+          "unsubscribe"
+        ]
+      }
+    },
+    {
+      "name": "api limits inquiry",
+      "route_to": "Developer Support",
+      "patterns": {
+        "must_include_any": [
+          [
+            "limits",
+            "rate"
+          ],
+          [
+            "quota",
+            "usage"
+          ]
+        ],
+        "subject_keywords": [
+          "api",
+          "developer"
+        ],
+        "negative": [
+          "unsubscribe"
+        ]
+      }
+    },
+    {
+      "name": "request for refund status",
+      "route_to": "Support",
+      "patterns": {
+        "must_include_any": [
+          [
+            "refund",
+            "status"
+          ],
+          [
+            "update",
+            "request"
+          ]
+        ],
+        "subject_keywords": [
+          "invoice"
+        ],
+        "negative": [
+          "unsubscribe"
+        ]
+      }
+    },
+    {
+      "name": "technical support - app performance issue",
+      "route_to": "Support",
+      "patterns": {
+        "must_include_any": [
+          [
+            "slow",
+            "performance"
+          ],
+          [
+            "lag",
+            "issue"
+          ]
+        ],
+        "subject_keywords": [
+          "app",
+          "technical"
+        ],
+        "negative": [
+          "unsubscribe"
+        ]
+      }
+    },
+    {
+      "name": "partner program inquiry",
+      "route_to": "Partnerships",
+      "patterns": {
+        "must_include_any": [
+          [
+            "program",
+            "partner"
+          ],
+          [
+            "collaboration",
+            "opportunity"
+          ]
+        ],
+        "subject_keywords": [
+          "partnership",
+          "business"
+        ],
+        "negative": [
+          "unsubscribe"
+        ]
+      }
+    },
+    {
+      "name": "tax issue",
+      "route_to": "Accounting",
+      "patterns": {
+        "must_include_any": [
+          [
+            "tax",
+            "issue"
+          ],
+          [
+            "audit",
+            "review"
+          ]
+        ],
+        "subject_keywords": [
+          "invoice",
+          "bill"
+        ],
+        "negative": [
+          "unsubscribe"
+        ]
+      }
+    },
+    {
+      "name": "request quote",
+      "route_to": "Sales",
+      "patterns": {
+        "must_include_any": [
+          [
+            "quote",
+            "offer"
+          ],
+          [
+            "proposal",
+            "price"
+          ]
+        ],
+        "subject_keywords": [
+          "plan",
+          "price"
+        ],
+        "negative": [
+          "unsubscribe"
+        ]
+      }
+    },
+    {
+      "name": "billing issue",
+      "route_to": "Billing",
+      "patterns": {
+        "must_include_any": [
+          [
+            "issue",
+            "problem"
+          ],
+          [
+            "error",
+            "billing"
+          ]
+        ],
+        "subject_keywords": [
+          "payment",
+          "charge"
+        ],
+        "negative": [
+          "unsubscribe"
+        ]
+      }
+    },
+    {
+      "name": "feature request",
+      "route_to": "Development",
+      "patterns": {
+        "must_include_any": [
+          [
+            "request",
+            "feature"
+          ],
+          [
+            "suggestion",
+            "improvement"
+          ]
+        ],
+        "subject_keywords": [
+          "app",
+          "technical"
+        ],
+        "negative": [
+          "unsubscribe"
+        ]
+      }
+    },
+    {
+      "name": "email verification issue",
+      "route_to": "Support",
+      "patterns": {
+        "must_include_any": [
+          [
+            "verify",
+            "email"
+          ],
+          [
+            "confirm",
+            "account"
+          ]
+        ],
+        "subject_keywords": [
+          "email",
+          "verification"
+        ],
+        "negative": [
+          "unsubscribe"
+        ]
+      }
+    },
+    {
+      "name": "job_application",
+      "route_to": "job_application",
+      "patterns": {
+        "must_include_any": [
+          [
+            "job application",
+            "applying for",
+            "product manager"
+          ]
+        ],
+        "subject_keywords": [
+          "hr"
+        ],
+        "sender_domain_boost": [],
+        "negative": [
+          "block spam",
+          "unsubscribe",
+          "promotion"
+        ]
+      }
+    },
+    {
+      "name": "app_crash",
+      "route_to": "app_crash",
+      "patterns": {
+        "must_include_any": [
+          [
+            "app crashes",
+            "immediately after launching"
+          ]
+        ],
+        "subject_keywords": [
+          "app"
+        ],
+        "sender_domain_boost": [],
+        "negative": []
+      }
+    },
+    {
+      "name": "request_refund",
+      "route_to": "request_refund",
+      "patterns": {
+        "must_include_any": [
+          [
+            "refund",
+            "wrong",
+            "invoice"
+          ],
+          [
+            "charge",
+            "twice"
+          ]
+        ],
+        "subject_keywords": [
+          "refund",
+          "one"
+        ],
+        "sender_domain_boost": [
+          "paypal.com",
+          "billing@"
+        ],
+        "negative": []
+      }
+    },
+    {
+      "name": "Job_Application",
+      "route_to": "Job_Application",
+      "patterns": {
+        "must_include_any": [
+          [
+            "job",
+            "application"
+          ],
+          [
+            "product manager"
+          ]
+        ],
+        "subject_keywords": [
+          "cv"
+        ],
+        "sender_domain_boost": [],
+        "negative": []
+      }
+    },
+    {
+      "name": "technical_support",
+      "route_to": "technical_support",
+      "patterns": {
+        "must_include_any": [
+          [
+            "app",
+            "crash"
+          ],
+          [
+            "startup"
+          ]
+        ],
+        "subject_keywords": [
+          "error"
+        ],
+        "sender_domain_boost": [],
+        "negative": []
+      }
+    },
+    {
+      "name": "app_issue",
+      "route_to": "app_issue",
+      "patterns": {
+        "must_include_any": [
+          [
+            "app",
+            "crash"
+          ],
+          [
+            "startup"
+          ]
+        ],
+        "subject_keywords": [
+          "app"
+        ],
+        "sender_domain_boost": [],
+        "negative": []
+      }
+    }
+  ]
+}
